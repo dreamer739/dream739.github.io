@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>사과 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>🍎 사과 게임</h1>
+            <div class="info-board">
+                <div class="score">점수: <span id="score">0</span> / 170</div>
+                <div class="time">남은 시간: <span id="time">120</span>초</div>
+            </div>
+            <div class="time-bar-container">
+                <div id="timeBar" class="time-bar"></div>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div class="controls">
+            <p>드래그로 사과를 선택하세요. 합이 10이 되면 빨간색으로 표시됩니다.</p>
+            <button id="startBtn">게임 시작</button>
+            <button id="resetBtn">리셋</button>
+        </div>
+        <div id="gameOver" class="game-over hidden">
+            <h2>게임 종료!</h2>
+            <p>최종 점수: <span id="finalScore">0</span> / 170</p>
+            <p id="clearTime" class="hidden">클리어 시간: <span id="clearTimeValue">0</span>초</p>
+            <button id="restartBtn">다시 시작</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
